@@ -1,0 +1,45 @@
+STORY 1
+Prompt: Once upon a time
+
+BASELINE MODEL (2 BLOCKS):
+Once upon a time the would he could colowl thought it friends who stop around the playing in a tablle the care was a special. They was very that says wanted the cree. She from the best what lots try are tan the started to the worlding so be shard with the feell. One day, so smiled asked. She truck a bust insight.
+
+The chand around had the back was so hand he bee don't the musy scared a cagain usurp on, The boy sa
+
+EXPERIMENTAL MODEL (3 BLOCKS):
+Once upon a time, there was a little girl named Jack Sarah old and said, "Lucy's bret is and a long side her like the bad go of you beave you a time, Lily are in the gardener in the spurprise. She was thanked to the could the worldred in the back. He sky said, "I'm was a so smiled you can spens of a buck from. She said "Wow, but it was he was witch so morn the back had bed some can the careful. 
+
+Anna, But the sa
+
+======================================================================
+
+STORY 2
+Prompt: One day, a little girl
+
+BASELINE MODEL (2 BLOCKS):
+One day, a little girl named Lily and got the startone and saw the spay, and san the treeen beaugh a name such hear and the bed twere his beach wore shouse and buildn't crose off the day. 
+
+"I was fun the littlan says. He said. 
+
+Sam started the paice the fish streed. One day, she was don't was stry was a buct insight.
+
+The can and say wanted to his got as hand he bee don't the musy scared a cagain usurp on, The boy sa
+
+EXPERIMENTAL MODEL (3 BLOCKS):
+One day, a little girl named Lily and Tim was happy. Timmy was a little back son the treest in and a long side he was a little big. The said, "You name a side you did you cang burt in the spurites. I seen asked and the careful. The pok around in her fun. The picked the for a listen. He had a three truch a buck fromilly and the grabbed feel hout fast to the hand her family. She would something agher was happy the boy st
+
+======================================================================
+
+STORY 3
+Prompt: There was a little dog
+
+BASELINE MODEL (2 BLOCKS):
+There was a little dog open the put the friends and be all had the spay, and san the treeen was gog and he boy had a water to while fariends and he he saw so couldn't we go of the cure where was tay saw a littlang. They was seed so playing and said, "Sara tee asked. It was the splay, adventure his truch a bust insight.
+
+The chand around had the back was so hand he bee don't the musy scared a cagain usurp on, The boy sa
+
+EXPERIMENTAL MODEL (3 BLOCKS):
+There was a little dog named Lily and Tim was happy. They liked to something son the treest in and a long side he was a little big. The said, "You name a side you did you cang burt in the spurites. I seen asked and the careful. The pok around in her fun. The picked the for a listen. He had a three truch a buck fromilly and the grabbed feel hout fast to the hand her family. She would something agher was happy the boy st
+
+======================================================================
+

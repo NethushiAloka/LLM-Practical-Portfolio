@@ -1,0 +1,3 @@
+Evaluation Method,Validation Loss,Validation Perplexity,Evaluated Tokens
+Sampled Validation,1.3460036357243856,3.842040615449036,61440
+Sequential Validation,1.3462708357727704,3.843067346052505,155392

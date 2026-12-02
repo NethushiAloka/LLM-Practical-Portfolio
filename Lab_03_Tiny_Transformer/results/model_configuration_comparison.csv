@@ -1,0 +1,11 @@
+Hyperparameter,Baseline Model,Experimental Model
+Vocabulary Size,82.0,82.0
+Context Length,64.0,64.0
+Batch Size,32.0,32.0
+Embedding Dimension,64.0,64.0
+Attention Heads,4.0,4.0
+Transformer Blocks,2.0,3.0
+Dropout,0.1,0.1
+Learning Rate,0.001,0.001
+Training Epochs,10.0,10.0
+Steps per Epoch,200.0,200.0
