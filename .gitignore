@@ -183,3 +183,23 @@ cython_debug/
 
 # Temporary environment testing notebook
 /test_environment.ipynb
+
+# Lab 06 - Google OAuth credentials
+credentials.json
+token.json
+client_secret*.json
+
+# Local agent memory databases
+memory.db
+*.sqlite
+*.sqlite3
+
+# Local virtual environments
+rag_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
