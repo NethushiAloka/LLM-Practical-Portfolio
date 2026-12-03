@@ -1,0 +1,15 @@
+Metric,Value
+Completed epochs,10.0
+Total optimiser updates,70.0
+Training duration (seconds),41.1723754199993
+Training samples per second,12.342
+Training steps per second,1.728
+Overall training loss,1.3816698738506863
+Initial logged loss,1.9949990510940552
+Final logged loss,0.8859250545501709
+Minimum logged loss,0.7443891167640686
+Minimum loss step,56.0
+First-to-last loss reduction (%),55.592707973252885
+Initial GPU memory (GiB),1.372480869293213
+Peak GPU memory (GiB),2.601931571960449
+Final GPU memory (GiB),1.4048309326171875

@@ -1,0 +1,9 @@
+Metric,Value
+Original model parameters,"361,821,120"
+Total parameters after LoRA,"365,097,920"
+Additional LoRA parameters,"3,276,800"
+Trainable parameters,"3,276,800"
+Frozen parameters,"361,821,120"
+Trainable parameters (%),0.8975
+Frozen parameters (%),99.1025
+Trainable parameter reduction (%),99.0944

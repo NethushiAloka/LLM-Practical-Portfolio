@@ -1,0 +1,86 @@
+{
+    "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "fine_tuning_method": "LoRA",
+    "domain": "TechNova Computers Customer Service",
+    "quantisation": null,
+    "random_seed": 42,
+    "dataset": {
+        "training_samples": 50,
+        "evaluation_samples": 15,
+        "maximum_sequence_length": 256
+    },
+    "lora_configuration": {
+        "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+        "method": "LoRA",
+        "quantisation": null,
+        "rank": 16,
+        "alpha": 32,
+        "dropout": 0.05,
+        "target_modules": [
+            "k_proj",
+            "o_proj",
+            "q_proj",
+            "v_proj"
+        ],
+        "bias": "none",
+        "task_type": "CAUSAL_LM",
+        "adapted_modules": 128,
+        "original_parameters": 361821120,
+        "total_parameters_after_lora": 365097920,
+        "trainable_parameters": 3276800,
+        "frozen_parameters": 361821120,
+        "trainable_percentage": 0.8975,
+        "frozen_percentage": 99.1025,
+        "trainable_parameter_reduction_percentage": 99.0944
+    },
+    "training_configuration": {
+        "epochs": 10,
+        "batch_size": 4,
+        "gradient_accumulation_steps": 2,
+        "effective_batch_size": 8,
+        "learning_rate": 0.0002,
+        "warmup_steps": 7,
+        "optimiser": "OptimizerNames.ADAMW_TORCH",
+        "scheduler": "SchedulerType.LINEAR",
+        "weight_decay": 0.01,
+        "max_grad_norm": 1.0,
+        "fp16": true,
+        "completion_only_loss": true
+    },
+    "training_performance": {
+        "completed_epochs": 10.0,
+        "optimiser_updates": 70,
+        "training_duration_seconds": 41.1723754199993,
+        "overall_training_loss": 1.3816698738506863,
+        "initial_logged_loss": 1.9949990510940552,
+        "final_logged_loss": 0.8859250545501709,
+        "minimum_logged_loss": 0.7443891167640686,
+        "loss_reduction_percentage": 55.592707973252885,
+        "peak_gpu_memory_gib": 2.601931571960449
+    },
+    "hardware": {
+        "gpu": "Tesla T4",
+        "cuda_version": "13.0"
+    },
+    "software_versions": {
+        "pytorch": "2.14.1+cu130",
+        "transformers": "5.23.0",
+        "datasets": "4.8.5",
+        "peft": "0.22.0",
+        "trl": "1.19.0",
+        "accelerate": "1.16.0"
+    },
+    "system_prompt": "You are a helpful customer service assistant for TechNova Computers. Provide clear, accurate and concise answers to customer questions. If you do not know the requested information, acknowledge this and direct the customer to customer support.",
+    "generation_configuration": {
+        "max_new_tokens": 80,
+        "do_sample": false,
+        "num_beams": 1,
+        "pad_token_id": 2,
+        "eos_token_id": 2
+    },
+    "saved_model": {
+        "adapter_directory": "models/fine_tuned_lora_adapter",
+        "adapter_weights_size_mib": 12.532264709472656,
+        "total_directory_size_mib": 15.898824691772461
+    }
+}

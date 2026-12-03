@@ -1,0 +1,4 @@
+Metric,Original Model,Fine-Tuned Model
+Total evaluation time (seconds),27.3154,12.0473
+Mean inference time (seconds),1.8184133333333332,0.80052
+Mean response length (tokens),49.666666666666664,14.666666666666666

@@ -1,0 +1,19 @@
+Hyperparameter,Value
+Training samples,50
+Number of epochs,10
+Batch size per device,4
+Gradient accumulation steps,2
+Effective batch size,8
+Learning rate,0.0002
+Optimiser,OptimizerNames.ADAMW_TORCH
+Learning rate scheduler,SchedulerType.LINEAR
+Warm-up steps,7
+Weight decay,0.01
+Maximum gradient norm,1.0
+Maximum sequence length,256
+FP16 mixed precision,True
+BF16 mixed precision,False
+Completion-only loss,True
+Sequence packing,False
+Gradient checkpointing,False
+Random seed,42

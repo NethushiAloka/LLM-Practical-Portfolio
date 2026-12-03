@@ -1,0 +1,24 @@
+{
+    "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "method": "LoRA",
+    "quantisation": null,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": [
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "v_proj"
+    ],
+    "bias": "none",
+    "task_type": "CAUSAL_LM",
+    "adapted_modules": 128,
+    "original_parameters": 361821120,
+    "total_parameters_after_lora": 365097920,
+    "trainable_parameters": 3276800,
+    "frozen_parameters": 361821120,
+    "trainable_percentage": 0.8975,
+    "frozen_percentage": 99.1025,
+    "trainable_parameter_reduction_percentage": 99.0944
+}

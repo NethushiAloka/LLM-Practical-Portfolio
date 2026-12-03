@@ -1,0 +1,11 @@
+Metric,Original Model,Fine-Tuned Model
+Total Questions,15.0,15.0
+Correct Responses,0.0,0.0
+Partially Correct Responses,1.0,1.0
+Incorrect Responses,14.0,14.0
+Total Awarded Score,1.0,1.0
+Maximum Possible Score,30.0,30.0
+Strict Factual Accuracy (%),0.0,0.0
+Normalised Response Score (%),3.3333333333333335,3.3333333333333335
+Mean Inference Time (seconds),1.8184133333333332,0.80052
+Total Evaluation Time (seconds),27.3154,12.0473

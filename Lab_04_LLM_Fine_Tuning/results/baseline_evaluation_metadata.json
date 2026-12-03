@@ -1,0 +1,15 @@
+{
+    "model_name": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "random_seed": 42,
+    "system_prompt": "You are a helpful customer service assistant for TechNova Computers. Provide clear, accurate and concise answers to customer questions. If you do not know the requested information, acknowledge this and direct the customer to customer support.",
+    "generation_configuration": {
+        "max_new_tokens": 80,
+        "do_sample": false,
+        "num_beams": 1,
+        "pad_token_id": 2,
+        "eos_token_id": 2
+    },
+    "number_of_questions": 15,
+    "total_evaluation_time_seconds": 27.3154,
+    "mean_inference_time_seconds": 1.8184133333333332
+}

@@ -1,0 +1,13 @@
+Validation Check,Expected,Actual,Status
+Training records,50,50,Passed
+Evaluation records,15,15,Passed
+Training missing values,0,0,Passed
+Evaluation missing values,0,0,Passed
+Training empty fields,0,0,Passed
+Evaluation empty fields,0,0,Passed
+Duplicate training questions,0,0,Passed
+Duplicate evaluation questions,0,0,Passed
+Total question overlap,5,5,Passed
+Intentional seen question overlap,5,5,Passed
+Unseen question overlap,0,0,Passed
+Unknown-information question overlap,0,0,Passed

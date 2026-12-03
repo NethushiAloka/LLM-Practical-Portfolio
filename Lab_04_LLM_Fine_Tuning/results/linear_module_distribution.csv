@@ -1,0 +1,9 @@
+Module Name,Number of Layers
+down_proj,32
+gate_proj,32
+k_proj,32
+lm_head,1
+o_proj,32
+q_proj,32
+up_proj,32
+v_proj,32

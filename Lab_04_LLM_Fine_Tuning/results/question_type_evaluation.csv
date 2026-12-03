@@ -1,0 +1,7 @@
+Question Type,Model,Total Questions,Correct Responses,Partially Correct Responses,Incorrect Responses,Total Awarded Score,Maximum Possible Score,Strict Factual Accuracy (%),Normalised Response Score (%)
+Seen,Original Model,5,0,0,5,0,10,0.0,0.0
+Seen,Fine-Tuned Model,5,0,1,4,1,10,0.0,10.0
+Unseen Paraphrased,Original Model,8,0,1,7,1,16,0.0,6.25
+Unseen Paraphrased,Fine-Tuned Model,8,0,0,8,0,16,0.0,0.0
+Unknown Information,Original Model,2,0,0,2,0,4,0.0,0.0
+Unknown Information,Fine-Tuned Model,2,0,0,2,0,4,0.0,0.0
